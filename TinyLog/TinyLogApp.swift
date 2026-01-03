@@ -12,7 +12,9 @@ import SwiftData
 struct TinyLogApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            FeedLog.self,
+            DiaperLog.self,
+            SleepLog.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
